@@ -1,0 +1,19 @@
+[
+  {
+    "ts": "2025-10-17T09:00:00Z",
+    "item_id": "init_record",
+    "tag": "bootstrap",
+    "predicted_confidence": 0.5,
+    "observed_confidence": 0.5,
+    "reward": 0.0,
+    "samples": 0,
+    "prev_threshold": 0.5,
+    "new_threshold": 0.5,
+    "alpha_used": 0.2,
+    "note": "Initial adaptive cycle bootstrap log"
+  }
+]
+
+
+{"ts": "2025-10-17T07:47:12.969179", "item_id": "string", "tag": "string", "predicted_confidence": 0.0, "observed_confidence": 0.0, "reward": -0.1, "samples": 1, "prev_threshold": 0.5, "new_threshold": 0.4, "alpha_used": 0.2}
+{"ts": "2025-10-17T07:47:13.895405", "item_id": "string", "tag": "string", "predicted_confidence": 0.0, "observed_confidence": 0.0, "reward": -0.1, "samples": 1, "prev_threshold": 0.4, "new_threshold": 0.32000000000000006, "alpha_used": 0.2}

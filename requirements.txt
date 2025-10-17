@@ -1,0 +1,24 @@
+# FastAPI framework
+fastapi==0.103.0
+
+# Pydantic for data validation
+pydantic==2.3.0
+
+# ASGI server
+uvicorn[standard]==0.22.0
+
+# SQLAlchemy for ORM
+sqlalchemy==2.0.21
+
+# MySQL database connector
+mysqlclient==2.2.0
+
+# Optional: environment variable management
+python-dotenv==1.0.1
+
+httpx
+
+fastapi
+uvicorn
+httpx
+

@@ -1,0 +1,22 @@
+{
+  "item_id": "item_1234",
+  "timestamp": "2025-10-17T13:30:00Z",
+  "tags": [
+    {
+      "tag": "sports",
+      "predicted_confidence": 0.8,
+      "ctr": 0.5,
+      "approvals": 10,
+      "rejections": 2,
+      "samples": 12
+    },
+    {
+      "tag": "technology",
+      "predicted_confidence": 0.6,
+      "ctr": 0.4,
+      "approvals": 5,
+      "rejections": 1,
+      "samples": 6
+    }
+  ]
+}
